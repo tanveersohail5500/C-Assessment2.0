@@ -1,0 +1,15 @@
+C:\Users\ADVANCES  PC\Desktop\C# Assingment\C# Assingment\C# Assingment\bin\Debug\net10.0\C# Assingment.exe
+C:\Users\ADVANCES  PC\Desktop\C# Assingment\C# Assingment\C# Assingment\bin\Debug\net10.0\C# Assingment.deps.json
+C:\Users\ADVANCES  PC\Desktop\C# Assingment\C# Assingment\C# Assingment\bin\Debug\net10.0\C# Assingment.runtimeconfig.json
+C:\Users\ADVANCES  PC\Desktop\C# Assingment\C# Assingment\C# Assingment\bin\Debug\net10.0\C# Assingment.dll
+C:\Users\ADVANCES  PC\Desktop\C# Assingment\C# Assingment\C# Assingment\bin\Debug\net10.0\C# Assingment.pdb
+C:\Users\ADVANCES  PC\Desktop\C# Assingment\C# Assingment\C# Assingment\obj\Debug\net10.0\C# Assingment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADVANCES  PC\Desktop\C# Assingment\C# Assingment\C# Assingment\obj\Debug\net10.0\C# Assingment.AssemblyInfoInputs.cache
+C:\Users\ADVANCES  PC\Desktop\C# Assingment\C# Assingment\C# Assingment\obj\Debug\net10.0\C# Assingment.AssemblyInfo.cs
+C:\Users\ADVANCES  PC\Desktop\C# Assingment\C# Assingment\C# Assingment\obj\Debug\net10.0\C# Assingment.csproj.CoreCompileInputs.cache
+C:\Users\ADVANCES  PC\Desktop\C# Assingment\C# Assingment\C# Assingment\obj\Debug\net10.0\C# Assingment.dll
+C:\Users\ADVANCES  PC\Desktop\C# Assingment\C# Assingment\C# Assingment\obj\Debug\net10.0\refint\C# Assingment.dll
+C:\Users\ADVANCES  PC\Desktop\C# Assingment\C# Assingment\C# Assingment\obj\Debug\net10.0\C# Assingment.pdb
+C:\Users\ADVANCES  PC\Desktop\C# Assingment\C# Assingment\C# Assingment\obj\Debug\net10.0\C# Assingment.genruntimeconfig.cache
+C:\Users\ADVANCES  PC\Desktop\C# Assingment\C# Assingment\C# Assingment\obj\Debug\net10.0\ref\C# Assingment.dll
+C:\Users\ADVANCES  PC\Desktop\C# Assingment\C# Assingment\C# Assingment\obj\Debug\net10.0\C# Assingment.sourcelink.json

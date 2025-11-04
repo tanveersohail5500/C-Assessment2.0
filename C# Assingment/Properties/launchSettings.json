@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "C# Assingment": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
